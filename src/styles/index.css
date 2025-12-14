@@ -9,3 +9,17 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.containerCounter{
+    height: 250px;
+    background-color: rgb(179, 171, 171);
+    width: 75%;
+    margin-top: 5%;
+}
+.flip{
+    height: 75%;
+    font-size: 400%;
+   font-family: "Workbench", sans-serif;
+}
+.icon{
+    font-size: 400%;
+}

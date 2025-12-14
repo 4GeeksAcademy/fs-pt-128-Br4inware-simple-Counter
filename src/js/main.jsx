@@ -11,8 +11,26 @@ import '../styles/index.css'
 // components
 import Home from './components/Home';
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <Home/>
-  </React.StrictMode>,
-)
+
+
+const reactRender = ReactDOM.createRoot(document.getElementById('root'))
+
+let count = 0;
+
+setInterval(() => {
+  let numToString = count.toString();
+
+  let digitos = numToString.split('').map(digito => parseInt(digito));
+
+
+  console.log(digitos);
+  
+  reactRender.render(
+    <React.StrictMode>
+      <Home count={count}/>
+    </React.StrictMode>,
+  )
+
+  count++
+
+}, 1000);

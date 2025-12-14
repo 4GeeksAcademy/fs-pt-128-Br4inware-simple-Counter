@@ -2,25 +2,24 @@ import React from "react";
 
 //include images into your bundle
 import rigoImage from "../../img/rigo-baby.jpg";
-
+import { Digito } from "./Digito";
 //create your first component
-const Home = () => {
+const Home = ({ count }) => {
 	return (
-		<div className="text-center">
-            
-
-			<h1 className="text-center mt-5">Hello Rigo!</h1>
-			<p>
-				<img src={rigoImage} />
-			</p>
-			<a href="#" className="btn btn-success">
-				If you see this green button... bootstrap is working...
-			</a>
-			<p>
-				Made by{" "}
-				<a href="http://www.4geeksacademy.com">4Geeks Academy</a>, with
-				love!
-			</p>
+		<div className="d-flex justify-content-center">
+			<div className=" containerCounter text-center d-flex row column-gap-1 justify-content-center align-content-center">
+				<div className=" flip icon rounded-3 bg-dark col-1 d-flex align-items-center">
+					<div className="card-body text-light ">
+						<i className="fa-regular fa-clock"></i>
+					</div>
+				</div>
+				<Digito digito={0} />
+				<Digito digito={0} />
+				<Digito digito={0} />
+				<Digito digito={0} />
+				<Digito digito={0} />
+				<Digito digito={count} />
+			</div>
 		</div>
 	);
 };
